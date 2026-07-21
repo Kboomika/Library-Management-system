@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="users.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👤 User Management</h1>
+
+    <form id="userForm">
+
+        <input type="text" id="userName" placeholder="User Name" required>
+
+        <input type="tel" id="userPhone" placeholder="Phone Number" required>
+
+        <input type="email" id="userEmail" placeholder="Email Address" required>
+
+        <input type="text" id="userAddress" placeholder="Address" required>
+
+        <button type="submit">Add User</button>
+
+    </form>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>User Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="userTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="users.js"></script>
+
+</body>
+</html>
